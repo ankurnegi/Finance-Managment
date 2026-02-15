@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  body {
+    @apply bg-black text-white;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-100;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-300 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-dark-400;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-400 via-purple-400 to-green-400 bg-clip-text text-transparent;
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-r from-blue-600 via-purple-600 to-green-600;
+  }
+  
+  .glass-card {
+    @apply bg-[#1a1a1a]/50 backdrop-blur-lg border border-[#404040] rounded-2xl;
+  }
+  
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/20;
+  }
+}
+
+@layer utilities {
+  .bg-dark-100 {
+    background-color: #1a1a1a;
+  }
+  .bg-dark-200 {
+    background-color: #2d2d2d;
+  }
+  .bg-dark-300 {
+    background-color: #404040;
+  }
+  .text-dark-400 {
+    color: #999999;
+  }
+  .border-dark-300 {
+    border-color: #404040;
+  }
+}
